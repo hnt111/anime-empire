@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.animeempire.game'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.animeempire.game'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0'
+    }
+}
